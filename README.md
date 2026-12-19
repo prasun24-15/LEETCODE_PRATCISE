@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0962-maximum-width-ramp](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0962-maximum-width-ramp) |
+## Math
+|  |
+| ------- |
+| [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
 <!---LeetCode Topics End-->
