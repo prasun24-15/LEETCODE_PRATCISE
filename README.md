@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Monotonic Stack
 |  |
 | ------- |
