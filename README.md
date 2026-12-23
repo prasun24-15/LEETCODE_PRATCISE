@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0155-min-stack) |
 | [0907-sum-of-subarray-minimums](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0962-maximum-width-ramp) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0143-reorder-list) |
 | [0962-maximum-width-ramp](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0962-maximum-width-ramp) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
@@ -69,4 +71,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Linked List
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0143-reorder-list) |
+## Recursion
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
