@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0319-bulb-switcher) |
 | [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
 ## Hash Table
 |  |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0143-reorder-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
