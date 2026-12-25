@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
 ## Hash Table
 |  |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0672-bulb-switcher-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -113,4 +115,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
