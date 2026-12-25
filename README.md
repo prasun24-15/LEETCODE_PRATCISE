@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0788-rotated-digits](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0788-rotated-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0907-sum-of-subarray-minimums) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -93,10 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0098-validate-binary-search-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0098-validate-binary-search-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -105,4 +108,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0098-validate-binary-search-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
