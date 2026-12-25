@@ -11,14 +11,17 @@
  */
 class Solution {
 public:
-    bool isValidBST(TreeNode* root) {
+    bool helper(TreeNode *root,long long maxi,long long mini){
         if(root == NULL) return true;
-        if(root -> left == NULL && root -> right == NULL) return true;
-        if(root -> left == NULL && root -> right -> val <= root -> val) return false;
-        if(root -> right == NULL && root -> left -> val >= root -> val) return false;
-        if(root -> right -> val <= root -> val || root -> left -> val >= root -> val) return false;
-        if(isValidBST(root -> left) == false) return false;
-        if(isValidBST(root -> right) == false) return false;
-        return true;
+        TreeNode * curr = root;
+        if(curr -> val >= maxi || curr -> val <=mini) return false;
+        bool left = helper(root -> left,curr->val,mini);
+        bool right = helper(root -> right,maxi,curr -> val);
+        return left && right;
+    }
+    bool isValidBST(TreeNode* root) {
+        long long mini = LLONG_MIN;
+        long long maxi = LLONG_MAX;
+        return helper(root,maxi,mini);
     }
 };
