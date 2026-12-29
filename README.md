@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0962-maximum-width-ramp](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0962-maximum-width-ramp) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -132,4 +135,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prasun24-15/LEETCODE_PRATCISE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
